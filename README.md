@@ -1,150 +1,161 @@
 
-<!-- AKANKSHA MISHRA | DARK EDITORIAL GITHUB PROFILE -->
+<!-- ================= HERO SECTION ================= -->
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0D0D12&height=190&section=header&text=AKANKSHA%20MISHRA&fontSize=48&fontColor=E8DDF5&animation=fadeIn&fontAlignY=40&desc=Curious%20Mind%20%7C%20Creative%20Builder&descSize=17&descColor=B8A7CE&descAlignY=65" width="100%" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2500&pause=1000&color=C7A9E8&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+Akanksha+Mishra+%F0%9F%91%8B;Exploring+Data+Analytics+%26+AI;Learning+%7C+Building+%7C+Creating;Turning+Ideas+Into+Projects+%E2%9C%A8" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FCE4EC,50:F4A6C1,100:E8A0BF&height=200&section=header&text=AKANKSHA%20MISHRA&fontSize=48&fontColor=17121A&fontAlignY=38&desc=Learning%20%E2%80%A2%20Experimenting%20%E2%80%A2%20Building&descAlignY=60&descSize=15" width="100%"/>
 
-<p align="center">
-  <a href="https://github.com/makanksha815-sudo">
-    <img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/akanksha-mishra-26b774380/">
-    <img src="https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=linkedin&logoColor=BFA2E8" />
-  </a>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=2800&pause=900&color=F4A6C1&center=true&vCenter=true&width=650&lines=Hello%2C+World!+I'm+Akanksha+%F0%9F%8E%80;Aspiring+Data+Analyst;Exploring+Artificial+Intelligence;Creative+Developer+in+Progress;Turning+Ideas+Into+Projects" alt="Typing SVG"/>
 
----
+<br/>
 
-## 01 / ABOUT ME
+**B.Tech CSE (IoT) Student | Data Enthusiast | Creative Thinker**
 
-```python
-class Akanksha:
-    def __init__(self):
-        self.name = "Akanksha Mishra"
-        self.education = "B.Tech CSE (IoT)"
-        self.college = "Thakur College of Engineering and Technology"
-        self.interests = [
-            "Data Analytics",
-            "Artificial Intelligence",
-            "Creative Development"
-        ]
-        self.learning = [
-            "SQL",
-            "Power BI",
-            "Java",
-            "Google Data Analytics"
-        ]
-        self.motto = "Learn. Experiment. Build. Repeat."
+<br/>
 
-me = Akanksha()
-```
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-F4A6C1?style=for-the-badge&logo=linkedin&logoColor=17121A)](https://www.linkedin.com/in/akanksha-mishra-26b774380/)
+[![GitHub](https://img.shields.io/badge/GitHub-17121A?style=for-the-badge&logo=github&logoColor=F4A6C1)](https://github.com/makanksha815-sudo)
 
-I'm a Computer Science student who enjoys exploring the intersection of technology, creativity and problem-solving.
-
-Currently exploring data analytics, AI and web development while building projects and experimenting with new technologies.
-
-I believe the best way to learn something is to build with it.
+</div>
 
 ---
 
-## 02 / CURRENTLY EXPLORING
+<!-- ================= ABOUT ME ================= -->
 
-| Area | Focus |
-|:---|:---|
-| Data Analytics | SQL, Power BI, Google Data Analytics |
-| Programming | Java, Python |
-| Development | HTML, CSS, JavaScript, React |
-| Artificial Intelligence | AI tools and applications |
-| Creative Work | Design and interactive experiences |
+<h2 align="center">୨୧ &nbsp; A LITTLE ABOUT ME &nbsp; ୨୧</h2>
 
----
+<div align="center">
 
-## 03 / FEATURED PROJECTS
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=19&duration=3500&pause=1000&color=F4A6C1&center=true&vCenter=true&width=650&lines=Curious+mind.+Creative+soul.;Always+learning+something+new.;Building+my+way+through+technology." alt="About me typing animation"/>
 
-<p align="center">
-  <a href="https://github.com/makanksha815-sudo/pizza-Sales-Analysis">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=makanksha815-sudo&repo=pizza-Sales-Analysis&theme=midnight-purple&hide_border=true" width="48%" />
-  </a>
-  <a href="https://github.com/makanksha815-sudo/StudySync-AI">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=makanksha815-sudo&repo=StudySync-AI&theme=midnight-purple&hide_border=true" width="48%" />
-  </a>
-</p>
+</div>
 
-<p align="center">
-  <a href="https://github.com/makanksha815-sudo/Desktop-pet">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=makanksha815-sudo&repo=Desktop-pet&theme=midnight-purple&hide_border=true" width="48%" />
-  </a>
-  <a href="https://github.com/makanksha815-sudo/java-student-marks-analyzer">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=makanksha815-sudo&repo=java-student-marks-analyzer&theme=midnight-purple&hide_border=true" width="48%" />
-  </a>
-</p>
+Hey! I'm **Akanksha Mishra**, a Computer Science student specializing in Internet of Things at **Thakur College of Engineering and Technology**.
 
-### Project overview
+I'm passionate about exploring the world of data, artificial intelligence and technology. I enjoy experimenting with ideas, creating projects and discovering how technology can solve real-world problems.
 
-- **Pizza Sales Analysis:** SQL-based sales analysis exploring business insights and Power BI visualisation.
-- **StudySync AI:** An AI-focused learning project exploring interactive study experiences.
-- **Desktop Pet:** A creative desktop application project.
-- **Java Student Marks Analyzer:** A Java project focused on student marks analysis.
+- 🎀 Exploring **Data Analytics and Artificial Intelligence**
+- 📊 Learning to turn raw data into meaningful insights
+- 💻 Building projects and improving my technical skills
+- ✨ Interested in creative development and problem-solving
 
 ---
 
-## 04 / TECH STACK
+<!-- ================= CURRENTLY LEARNING ================= -->
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,mysql,html,css,js,react,tailwind,git,github,vscode&theme=dark&perline=6" />
-</p>
+<h2 align="center">✧ &nbsp; CURRENTLY EXPLORING &nbsp; ✧</h2>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Power%20BI-18181B?style=flat-square&logo=powerbi&logoColor=F2C811" />
-  <img src="https://img.shields.io/badge/Canva-18181B?style=flat-square&logo=canva&logoColor=00C4CC" />
-</p>
+<div align="center">
 
----
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2500&pause=800&color=F4A6C1&center=true&vCenter=true&width=600&lines=SQL+%26+Database+Management;Power+BI+%26+Data+Visualization;Java+%26+Problem+Solving;Google+Data+Analytics;AI+%26+Creative+Technology" alt="Currently learning animation"/>
 
-## 05 / GITHUB STATISTICS
+<br/><br/>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=makanksha815-sudo&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github&include_all_commits=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=makanksha815-sudo&layout=compact&theme=midnight-purple&hide_border=true" height="165" />
-</p>
+<img src="https://skillicons.dev/icons?i=java,python,mysql,html,css,js,react,tailwind,git,github,vscode&theme=dark" />
 
----
+<br/>
 
-## 06 / CONTRIBUTION ACTIVITY
+<img src="https://img.shields.io/badge/Power%20BI-Learning-F4A6C1?style=flat-square&logo=powerbi&logoColor=17121A"/>
+<img src="https://img.shields.io/badge/Canva-Creative%20Design-F4A6C1?style=flat-square&logo=canva&logoColor=17121A"/>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/makanksha815-sudo/makanksha815-sudo/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake" />
-</p>
+</div>
 
 ---
 
-## 07 / BEYOND THE SCREEN
+<!-- ================= PROJECTS ================= -->
 
-- 💡 Interested in hackathons and collaborative projects
-- 🎨 Enjoy creating visual and interactive experiences
-- 🚀 Always curious about technology
+<h2 align="center">♡ &nbsp; SELECTED PROJECTS &nbsp; ♡</h2>
+
+<div align="center">
+
+<table>
+<tr>
+<td width="50%" align="center">
+
+### 📊 Pizza Sales Analysis
+
+SQL-based analysis of pizza sales data with Power BI visualizations to explore revenue, orders and sales trends.
+
+[![Pizza Sales](https://github-readme-stats.vercel.app/api/pin/?username=makanksha815-sudo&repo=Pizza-Sales-Analaysis&theme=github_dark&title_color=F4A6C1&icon_color=F4A6C1&border_color=F4A6C1)](https://github.com/makanksha815-sudo/Pizza-Sales-Analaysis)
+
+</td>
+<td width="50%" align="center">
+
+### 🤖 StudySync AI
+
+An AI-focused learning project designed to explore smarter and more interactive learning experiences.
+
+[![StudySync AI](https://github-readme-stats.vercel.app/api/pin/?username=makanksha815-sudo&repo=StudySync-AI&theme=github_dark&title_color=F4A6C1&icon_color=F4A6C1&border_color=F4A6C1)](https://github.com/makanksha815-sudo/StudySync-AI)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center">
+
+### 🖥️ Desktop Pet
+
+A desktop-based creative project.
+
+[![Desktop Pet](https://github-readme-stats.vercel.app/api/pin/?username=makanksha815-sudo&repo=Desktop-pet&theme=github_dark&title_color=F4A6C1&icon_color=F4A6C1&border_color=F4A6C1)](https://github.com/makanksha815-sudo/Desktop-pet)
+
+</td>
+<td width="50%" align="center">
+
+### ☕ Java Student Marks Analyzer
+
+A Java project focused on student marks and result analysis.
+
+[![Student Marks Analyzer](https://github-readme-stats.vercel.app/api/pin/?username=makanksha815-sudo&repo=java-student-marks-analyzer&theme=github_dark&title_color=F4A6C1&icon_color=F4A6C1&border_color=F4A6C1)](https://github.com/makanksha815-sudo/java-student-marks-analyzer)
+
+</td>
+</tr>
+</table>
+
+</div>
 
 ---
 
-<p align="center">
-  <i>"Stay curious. Keep creating. Never stop learning."</i>
-</p>
+<!-- ================= GITHUB STATS ================= -->
 
-<p align="center">
-  <a href="https://github.com/makanksha815-sudo">
-    <img src="https://img.shields.io/badge/Let's%20Connect-24212D?style=for-the-badge&logo=github&logoColor=C7A9E8" />
-  </a>
-</p>
+<h2 align="center">✦ &nbsp; GITHUB ANALYTICS &nbsp; ✦</h2>
 
-<p align="center">
-  <sub>Designed with curiosity & a little creativity ♡</sub>
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0D0D12&height=65&section=footer" width="100%" />
-</p>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=makanksha815-sudo&show_icons=true&theme=github_dark&title_color=F4A6C1&icon_color=F4A6C1&text_color=E6EDF3&border_color=F4A6C1&hide_border=false&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=makanksha815-sudo&layout=compact&theme=github_dark&title_color=F4A6C1&text_color=E6EDF3&border_color=F4A6C1&hide_border=false" />
+
+<br/><br/>
+
+<img width="90%" src="https://streak-stats.demolab.com?user=makanksha815-sudo&theme=dark&background=0D1117&ring=F4A6C1&fire=F4A6C1&currStreakLabel=F4A6C1&sideLabels=F4A6C1&border=F4A6C1" />
+
+</div>
+
+---
+
+<!-- ================= CONTRIBUTION SNAKE ================= -->
+
+<h2 align="center">୨୧ &nbsp; MY CONTRIBUTION JOURNEY &nbsp; ୨୧</h2>
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/makanksha815-sudo/makanksha815-sudo/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake"/>
+
+</div>
+
+---
+
+<!-- ================= CLOSING ================= -->
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=21&duration=3500&pause=1000&color=F4A6C1&center=true&vCenter=true&width=600&lines=Dream+big.+Start+small.;Progress+over+perfection.;The+best+is+yet+to+come+%E2%9C%A8" alt="Closing typing animation"/>
+
+<br/><br/>
+
+**Thanks for stopping by! ♡**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E8A0BF,50:F4A6C1,100:FCE4EC&height=110&section=footer" width="100%"/>
+
+</div>
