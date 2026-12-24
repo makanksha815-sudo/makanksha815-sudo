@@ -1,11 +1,11 @@
-
+```markdown
 <!-- ================= HERO SECTION ================= -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FCE4EC,50:F4A6C1,100:E8A0BF&height=200&section=header&text=AKANKSHA%20MISHRA&fontSize=48&fontColor=17121A&fontAlignY=38&desc=Learning%20%E2%80%A2%20Experimenting%20%E2%80%A2%20Building&descAlignY=60&descSize=15" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:321923,50:572B3A,100:8B626B&height=200&section=header&text=AKANKSHA%20MISHRA&fontSize=48&fontColor=F5EFE6&fontAlignY=38&desc=Learning%20%E2%80%A2%20Experimenting%20%E2%80%A2%20Building&descAlignY=60&descSize=15" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=2800&pause=900&color=F4A6C1&center=true&vCenter=true&width=650&lines=Hello%2C+World!+I'm+Akanksha+%F0%9F%8E%80;Aspiring+Data+Analyst;Exploring+Artificial+Intelligence;Creative+Developer+in+Progress;Turning+Ideas+Into+Projects" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=2800&pause=900&color=E8DCC8&center=true&vCenter=true&width=650&lines=Hello%2C+World!+I'm+Akanksha;Aspiring+Data+Analyst;Exploring+Artificial+Intelligence;Creative+Developer+in+Progress;Turning+Ideas+Into+Projects" alt="Typing SVG"/>
 
 <br/>
 
@@ -13,8 +13,8 @@
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-F4A6C1?style=for-the-badge&logo=linkedin&logoColor=17121A)](https://www.linkedin.com/in/akanksha-mishra-26b774380/)
-[![GitHub](https://img.shields.io/badge/GitHub-17121A?style=for-the-badge&logo=github&logoColor=F4A6C1)](https://github.com/makanksha815-sudo)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-572B3A?style=for-the-badge&logo=linkedin&logoColor=F5EFE6)](https://www.linkedin.com/in/akanksha-mishra-26b774380/)
+[![GitHub](https://img.shields.io/badge/GitHub-321923?style=for-the-badge&logo=github&logoColor=E8DCC8)](https://github.com/makanksha815-sudo)
 
 </div>
 
@@ -26,7 +26,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=19&duration=3500&pause=1000&color=F4A6C1&center=true&vCenter=true&width=650&lines=Curious+mind.+Creative+soul.;Always+learning+something+new.;Building+my+way+through+technology." alt="About me typing animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=19&duration=3500&pause=1000&color=E8DCC8&center=true&vCenter=true&width=650&lines=Curious+mind.+Creative+thinker.;Always+learning+something+new.;Building+my+way+through+technology." alt="About me typing animation"/>
 
 </div>
 
@@ -41,13 +41,13 @@ I'm passionate about exploring the world of data, artificial intelligence and te
 
 ---
 
-<!-- ================= CURRENTLY LEARNING ================= -->
+<!-- ================= TECH STACK ================= -->
 
-<h2 align="center">✧ &nbsp; TECH STACK & LEARNING &nbsp; ✧</h2>
+<h2 align="center">TECH STACK & LEARNING</h2>
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2500&pause=800&color=56D6E8&center=true&vCenter=true&width=600&lines=SQL+%26+Database+Management;Power+BI+%26+Data+Visualization;Java+%26+Problem+Solving;Google+Data+Analytics;AI+%26+Creative+Technology" alt="Currently learning animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2500&pause=800&color=C7A77B&center=true&vCenter=true&width=600&lines=SQL+%26+Database+Management;Power+BI+%26+Data+Visualization;Java+%26+Problem+Solving;Google+Data+Analytics;AI+%26+Creative+Technology" alt="Currently learning animation"/>
 
 <br/><br/>
 
@@ -59,12 +59,12 @@ I'm passionate about exploring the world of data, artificial intelligence and te
 
 <br/>
 
-<h3>ADDITIONAL TOOLS</h3>
+<h3>TOOLS & CREATIVE TECHNOLOGY</h3>
 
 <p align="center">
-<img src="https://img.shields.io/badge/Power%20BI-Learning-F4A6C1?style=for-the-badge&logo=powerbi&logoColor=17121A" />
+<img src="https://img.shields.io/badge/Power%20BI-Data%20Visualization-572B3A?style=for-the-badge&logo=powerbi&logoColor=F5EFE6" />
 &nbsp;
-<img src="https://img.shields.io/badge/Canva-Creative%20Design-F4A6C1?style=for-the-badge&logo=canva&logoColor=17121A" />
+<img src="https://img.shields.io/badge/Canva-Creative%20Design-572B3A?style=for-the-badge&logo=canva&logoColor=F5EFE6" />
 </p>
 
 </div>
@@ -73,7 +73,7 @@ I'm passionate about exploring the world of data, artificial intelligence and te
 
 <!-- ================= PROJECTS ================= -->
 
-<h2 align="center">♡ &nbsp; SELECTED PROJECTS &nbsp; ♡</h2>
+<h2 align="center">SELECTED PROJECTS</h2>
 
 <div align="center">
 
@@ -85,7 +85,7 @@ I'm passionate about exploring the world of data, artificial intelligence and te
 
 SQL-based analysis of pizza sales data with Power BI visualizations to explore revenue, orders and sales trends.
 
-[![Pizza Sales](https://github-readme-stats.vercel.app/api/pin/?username=makanksha815-sudo&repo=Pizza-Sales-Analaysis&theme=github_dark&title_color=F4A6C1&icon_color=F4A6C1&border_color=F4A6C1)](https://github.com/makanksha815-sudo/Pizza-Sales-Analaysis)
+[![Pizza Sales](https://github-readme-stats.vercel.app/api/pin/?username=makanksha815-sudo&repo=Pizza-Sales-Analaysis&bg_color=321923&title_color=E8DCC8&text_color=F5EFE6&icon_color=C7A77B&border_color=8B626B)](https://github.com/makanksha815-sudo/Pizza-Sales-Analaysis)
 
 </td>
 <td width="50%" align="center">
@@ -94,7 +94,7 @@ SQL-based analysis of pizza sales data with Power BI visualizations to explore r
 
 An AI-focused learning project designed to explore smarter and more interactive learning experiences.
 
-[![StudySync AI](https://github-readme-stats.vercel.app/api/pin/?username=makanksha815-sudo&repo=StudySync-AI&theme=github_dark&title_color=F4A6C1&icon_color=F4A6C1&border_color=F4A6C1)](https://github.com/makanksha815-sudo/StudySync-AI)
+[![StudySync AI](https://github-readme-stats.vercel.app/api/pin/?username=makanksha815-sudo&repo=StudySync-AI&bg_color=321923&title_color=E8DCC8&text_color=F5EFE6&icon_color=C7A77B&border_color=8B626B)](https://github.com/makanksha815-sudo/StudySync-AI)
 
 </td>
 </tr>
@@ -106,7 +106,7 @@ An AI-focused learning project designed to explore smarter and more interactive 
 
 A desktop-based creative project.
 
-[![Desktop Pet](https://github-readme-stats.vercel.app/api/pin/?username=makanksha815-sudo&repo=Desktop-pet&theme=github_dark&title_color=F4A6C1&icon_color=F4A6C1&border_color=F4A6C1)](https://github.com/makanksha815-sudo/Desktop-pet)
+[![Desktop Pet](https://github-readme-stats.vercel.app/api/pin/?username=makanksha815-sudo&repo=Desktop-pet&bg_color=321923&title_color=E8DCC8&text_color=F5EFE6&icon_color=C7A77B&border_color=8B626B)](https://github.com/makanksha815-sudo/Desktop-pet)
 
 </td>
 <td width="50%" align="center">
@@ -115,7 +115,7 @@ A desktop-based creative project.
 
 A Java project focused on student marks and result analysis.
 
-[![Student Marks Analyzer](https://github-readme-stats.vercel.app/api/pin/?username=makanksha815-sudo&repo=java-student-marks-analyzer&theme=github_dark&title_color=F4A6C1&icon_color=F4A6C1&border_color=F4A6C1)](https://github.com/makanksha815-sudo/java-student-marks-analyzer)
+[![Student Marks Analyzer](https://github-readme-stats.vercel.app/api/pin/?username=makanksha815-sudo&repo=java-student-marks-analyzer&bg_color=321923&title_color=E8DCC8&text_color=F5EFE6&icon_color=C7A77B&border_color=8B626B)](https://github.com/makanksha815-sudo/java-student-marks-analyzer)
 
 </td>
 </tr>
@@ -125,15 +125,41 @@ A Java project focused on student marks and result analysis.
 
 ---
 
-<!-- ================= REPOSITORY INSIGHTS ================= -->
+<!-- ================= CURRENT FOCUS ================= -->
 
-<h2 align="center">REPOSITORY INSIGHTS</h2>
+<h2 align="center">CURRENT FOCUS</h2>
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=makanksha815-sudo&show_icons=true&theme=github_dark&title_color=F4A6C1&icon_color=56D6E8&text_color=E6EDF3&border_color=56D6E8&hide_border=false&rank_icon=github" />
+<table>
+<tr>
+<td align="center" width="33%">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=makanksha815-sudo&layout=compact&theme=github_dark&title_color=F4A6C1&text_color=E6EDF3&border_color=56D6E8&hide_border=false" />
+**DATA ANALYTICS**
+
+SQL · Power BI · Data Visualization
+
+</td>
+<td align="center" width="33%">
+
+**ARTIFICIAL INTELLIGENCE**
+
+Agentic AI · AI-powered applications
+
+</td>
+<td align="center" width="33%">
+
+**DEVELOPMENT**
+
+Java · Problem Solving · Projects
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=17&duration=3000&pause=1000&color=C7A77B&center=true&vCenter=true&width=600&lines=Learning+by+building.;Improving+one+project+at+a+time.;Curiosity+is+the+starting+point." alt="Current focus animation"/>
 
 </div>
 
@@ -141,7 +167,7 @@ A Java project focused on student marks and result analysis.
 
 <!-- ================= CONTRIBUTION SNAKE ================= -->
 
-<h2 align="center">୨୧ &nbsp; MY CONTRIBUTION JOURNEY &nbsp; ୨୧</h2>
+<h2 align="center">MY CONTRIBUTION JOURNEY</h2>
 
 <div align="center">
 
@@ -155,12 +181,13 @@ A Java project focused on student marks and result analysis.
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=21&duration=3500&pause=1000&color=F4A6C1&center=true&vCenter=true&width=600&lines=Dream+big.+Start+small.;Progress+over+perfection.;The+best+is+yet+to+come+%E2%9C%A8" alt="Closing typing animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=21&duration=3500&pause=1000&color=E8DCC8&center=true&vCenter=true&width=600&lines=Dream+big.+Start+small.;Progress+over+perfection.;The+best+is+yet+to+come." alt="Closing typing animation"/>
 
 <br/><br/>
 
-**Thanks for stopping by! ♡**
+**Thanks for stopping by!**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E8A0BF,50:F4A6C1,100:FCE4EC&height=110&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B626B,50:572B3A,100:321923&height=110&section=footer" width="100%"/>
 
 </div>
+```
