@@ -1,4 +1,4 @@
-```markdown
+
 <!-- ================= HERO SECTION ================= -->
 
 <div align="center">
