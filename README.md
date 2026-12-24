@@ -62,37 +62,14 @@ I'm passionate about exploring the world of data, artificial intelligence and te
 
 <h3>TOOLS & CREATIVE TECHNOLOGY</h3>
 
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="200">
-
-<img src="https://cdn.simpleicons.org/powerbi/F5EFE6" width="42" height="42" alt="Power BI"/>
-
-<br/>
-
-<strong>POWER BI</strong>
-
-<sub>Data Visualization</sub>
-
-</td>
-
-<td align="center" width="200">
-
-<img src="https://cdn.simpleicons.org/canva/F5EFE6" width="42" height="42" alt="Canva"/>
-
-<br/>
-
-<strong>CANVA</strong>
-
-<sub>Creative Design</sub>
-
-</td>
-</tr>
-</table>
+<p align="center">
+<img src="https://img.shields.io/badge/Power%20BI-Data%20Visualization-572B3A?style=for-the-badge&logo=powerbi&logoColor=F5EFE6" />
+&nbsp;
+<img src="https://img.shields.io/badge/Canva-Creative%20Design-572B3A?style=for-the-badge&logo=canva&logoColor=F5EFE6" />
+</p>
 
 </div>
+
 
 ---
 
