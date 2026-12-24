@@ -22,7 +22,7 @@
 
 <!-- ================= ABOUT ME ================= -->
 
-<h2 align="center">୨୧ &nbsp; A LITTLE ABOUT ME &nbsp; ୨୧</h2>
+<h2 align="center">A LITTLE ABOUT ME</h2>
 
 <div align="center">
 
@@ -34,29 +34,38 @@ Hey! I'm **Akanksha Mishra**, a Computer Science student specializing in Interne
 
 I'm passionate about exploring the world of data, artificial intelligence and technology. I enjoy experimenting with ideas, creating projects and discovering how technology can solve real-world problems.
 
-- 🎀 Exploring **Data Analytics and Artificial Intelligence**
-- 📊 Learning to turn raw data into meaningful insights
-- 💻 Building projects and improving my technical skills
-- ✨ Interested in creative development and problem-solving
+- `01` Exploring **Data Analytics and Artificial Intelligence**
+- `02` Learning to turn raw data into meaningful insights
+- `03` Building projects and improving my technical skills
+- `04` Interested in creative development and problem-solving
 
 ---
 
 <!-- ================= CURRENTLY LEARNING ================= -->
 
-<h2 align="center">✧ &nbsp; CURRENTLY EXPLORING &nbsp; ✧</h2>
+<h2 align="center">✧ &nbsp; TECH STACK & LEARNING &nbsp; ✧</h2>
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2500&pause=800&color=F4A6C1&center=true&vCenter=true&width=600&lines=SQL+%26+Database+Management;Power+BI+%26+Data+Visualization;Java+%26+Problem+Solving;Google+Data+Analytics;AI+%26+Creative+Technology" alt="Currently learning animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2500&pause=800&color=56D6E8&center=true&vCenter=true&width=600&lines=SQL+%26+Database+Management;Power+BI+%26+Data+Visualization;Java+%26+Problem+Solving;Google+Data+Analytics;AI+%26+Creative+Technology" alt="Currently learning animation"/>
 
 <br/><br/>
 
+<h3>PROGRAMMING & DEVELOPMENT</h3>
+
+<p align="center">
 <img src="https://skillicons.dev/icons?i=java,python,mysql,html,css,js,react,tailwind,git,github,vscode&theme=dark" />
+</p>
 
 <br/>
 
-<img src="https://img.shields.io/badge/Power%20BI-Learning-F4A6C1?style=flat-square&logo=powerbi&logoColor=17121A"/>
-<img src="https://img.shields.io/badge/Canva-Creative%20Design-F4A6C1?style=flat-square&logo=canva&logoColor=17121A"/>
+<h3>ADDITIONAL TOOLS</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Power%20BI-Learning-F4A6C1?style=for-the-badge&logo=powerbi&logoColor=17121A" />
+&nbsp;
+<img src="https://img.shields.io/badge/Canva-Creative%20Design-F4A6C1?style=for-the-badge&logo=canva&logoColor=17121A" />
+</p>
 
 </div>
 
@@ -116,19 +125,15 @@ A Java project focused on student marks and result analysis.
 
 ---
 
-<!-- ================= GITHUB STATS ================= -->
+<!-- ================= REPOSITORY INSIGHTS ================= -->
 
-<h2 align="center">✦ &nbsp; GITHUB ANALYTICS &nbsp; ✦</h2>
+<h2 align="center">REPOSITORY INSIGHTS</h2>
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=makanksha815-sudo&show_icons=true&theme=github_dark&title_color=F4A6C1&icon_color=F4A6C1&text_color=E6EDF3&border_color=F4A6C1&hide_border=false&rank_icon=github" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=makanksha815-sudo&show_icons=true&theme=github_dark&title_color=F4A6C1&icon_color=56D6E8&text_color=E6EDF3&border_color=56D6E8&hide_border=false&rank_icon=github" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=makanksha815-sudo&layout=compact&theme=github_dark&title_color=F4A6C1&text_color=E6EDF3&border_color=F4A6C1&hide_border=false" />
-
-<br/><br/>
-
-<img width="90%" src="https://streak-stats.demolab.com?user=makanksha815-sudo&theme=dark&background=0D1117&ring=F4A6C1&fire=F4A6C1&currStreakLabel=F4A6C1&sideLabels=F4A6C1&border=F4A6C1" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=makanksha815-sudo&layout=compact&theme=github_dark&title_color=F4A6C1&text_color=E6EDF3&border_color=56D6E8&hide_border=false" />
 
 </div>
 
